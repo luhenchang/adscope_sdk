@@ -157,10 +157,10 @@ export class AMPSRewardVideoManager {
     return payload
   }
 
-  private createErrorPayload(instanceId: string, code: number, message: string): RewardVideoCallbackPayload {
+  private createErrorPayload(instanceId: string, code?: number, message?: string): RewardVideoCallbackPayload {
     const payload = this.createPayload(instanceId)
-    payload.code = code
-    payload.message = message
+    payload.code = code ?? -1
+    payload.message = message ?? ''
     return payload
   }
 
@@ -211,7 +211,13 @@ export class AMPSRewardVideoManager {
       },
       onAdReward: (): void => {
         this.sendMessage(instanceId, AMPSRewardedVideoCallBackChannelMethod.onAdReward)
-      }
+      },
+      onAdRewardFailure: (code: number, message: string): void => {
+        this.sendPayload(
+          AMPSRewardedVideoCallBackChannelMethod.onServerRewardDidFail,
+          this.createErrorPayload(instanceId, code, message)
+        )
+      },
     }
   }
 
