@@ -7,11 +7,11 @@
         "material": {
           "certpath": "/Users/dzq_bookpro/.ohos/config/default_ohos_lIAHRka0ovwIzakWxeBCCDoXNNAPkWBMODxXjr1ZNvU=.cer",
           "keyAlias": "debugKey",
-          "keyPassword": "0000001B21FBAB65F69ED8D71FB033B05C2EAE4C13469D9A3F56550DF973804E3C74F3F7EC7F038F07BA3C",
+          "keyPassword": "0000001A763E14824F33CCCFAE8BE0792401E6CA700E972B29079BE018B26E6D23B729613F2996DC4BD5",
           "profile": "/Users/dzq_bookpro/.ohos/config/default_ohos_lIAHRka0ovwIzakWxeBCCDoXNNAPkWBMODxXjr1ZNvU=.p7b",
           "signAlg": "SHA256withECDSA",
           "storeFile": "/Users/dzq_bookpro/.ohos/config/default_ohos_lIAHRka0ovwIzakWxeBCCDoXNNAPkWBMODxXjr1ZNvU=.p12",
-          "storePassword": "0000001BEAA230D1710D2FD38427A19FD576B3640481A66E0CFBB85596B80C3D425804323302F43C9A47C5"
+          "storePassword": "0000001A7BAA7AD70DB9421716DD0CD50A60F51D7B411D14903FBC0AF1CE8AB7C0C8DACA97BE50851240"
         }
       }
     ],
